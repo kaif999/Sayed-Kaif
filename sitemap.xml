@@ -5,20 +5,4 @@
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
-  <!-- Placeholder service pages: publish these pages first, then keep them in the sitemap. -->
-  <url>
-    <loc>https://kaif999.github.io/Sayed-Kaif/services/google-business-profile/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://kaif999.github.io/Sayed-Kaif/services/local-citations/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://kaif999.github.io/Sayed-Kaif/services/local-seo/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
 </urlset>
